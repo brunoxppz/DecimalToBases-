@@ -5,11 +5,6 @@ using System.Text;
 
 namespace ConvertBases
 {
-    internal class Decimal
-    {
-
-    }
-
     internal class Convert
     {
         internal string convertBases(int value, int baseNumber)
